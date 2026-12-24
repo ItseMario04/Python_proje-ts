@@ -1,6 +1,6 @@
 # Intellectual Data Analysis
 
-Training custom ML models: 
+## Training custom ML models: 
 - Decision Tree;
 - K Nearest Neighbors (KNN);
 - Support Vector Machine (SVM);
