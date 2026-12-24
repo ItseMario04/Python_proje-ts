@@ -6,13 +6,13 @@
 - Support Vector Machine (SVM);
 - Random Forest (RF);
 
-Dimensionality reduction, clustering and classification of text data:
+## Dimensionality reduction, clustering and classification of text data:
 - K-means Clustering;
 - PCA (Principal Component Analysis) vs noPCA;
 - t-distributed Stochastic Neighbor Embedding (t-SNE);
 - Text сlassification and visualization with sklearn;
 
-Neural Network Foundations:
+## Neural Network Foundations:
 - Artificial neurons and activation functions;
 - Multilayer feedforward neural networks;
 - Backpropagation algorithm;
@@ -21,7 +21,7 @@ Neural Network Foundations:
 - Batch Normalization;
 - Fully Connected Neural Network (FC NN);
 
-Training Neural Networks: Optimization, Regularization, and Transfer Learning:
+## Training Neural Networks: Optimization, Regularization, and Transfer Learning:
 - Methods for preventing overfitting:
   - Dropout;
   - Early stopping;
@@ -32,7 +32,7 @@ Training Neural Networks: Optimization, Regularization, and Transfer Learning:
 - Autoencoders and latent representations;
 - Core PyTorch components and the neural network training loop;
 
-Convolutional Neural Networks (CNN): 
+## Convolutional Neural Networks (CNN): 
 - Convolutional operations and pooling;
 - Hierarchical image feature representations;
 - Key architectural concepts:
@@ -44,7 +44,7 @@ Convolutional Neural Networks (CNN):
 - Efficient convolution operations;
 - Using pre-trained CNNs for custom tasks;
 
-Recurrent Neural Networks (RNN): 
+## Recurrent Neural Networks (RNN): 
 - Hidden states and information propagation through time;
 - RNN, LSTM, and GRU architectures:
   - Capabilities;
@@ -62,7 +62,7 @@ Recurrent Neural Networks (RNN):
 - Encoder–decoder architecture for machine translation;
 - Attention mechanism;
 
-Transformers: 
+## Transformers: 
 - Attention, BERT, and GPT
 - Encoder–decoder architecture;
 - Self-attention mechanism;
@@ -75,26 +75,13 @@ Transformers:
 - Knowledge distillation:
   - DistilBERT;
 
-Modern LLMs: 
+## Modern LLMs: 
 - Input context processing and autoregressive text generation;
 - LLM adaptation and fine-tuning:
   - Full fine-tuning;
   - Low-Rank Adaptation (LoRA);
-  
-Generative Models: Diffusion and Flow Matching
-- Forward diffusion process and noise addition;
-- Training the reverse generative process;
-- Denoising Diffusion Probabilistic Models (DDPMs);
-- Noise prediction networks and their role in diffusion models;
-- Latent-space image generation:
-  - Latent Diffusion;
-  - Stable Diffusion;
-- Diffusion Transformers (DiTs);
-- Flow Matching:
-  - Learning velocity fields;
-  - Transforming a noise distribution into a data distribution;
 
-Vision-Language Models:
+## Vision-Language Models:
 - Self-supervised learning of visual representations:
   - DINO;
 - Contrastive learning and alignment of text and visual representations:
